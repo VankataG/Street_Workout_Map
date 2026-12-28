@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "eu.sw_map.twa",
+        "sha256_cert_fingerprints": ["1E:07:B4:82:BB:0C:41:1A:DC:82:65:B1:07:F4:F7:F6:0E:FA:D1:DD:41:15:9D:C7:14:B5:0B:EF:9E:68:A8:44"]
+      }
+    }]
